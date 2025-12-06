@@ -1,0 +1,128 @@
+
+/* =====================================================
+   frontend/src/styles/Notas.css
+   ===================================================== */
+
+.notas-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.notas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.busqueda-notas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.busqueda-notas input {
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.notas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.nota-card {
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.nota-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.nota-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.nota-header h3 {
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.nota-acciones {
+  display: flex;
+  gap: 6px;
+}
+
+.btn-icono-nota {
+  background: rgba(0,0,0,0.05);
+  border: none;
+  border-radius: 6px;
+  padding: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-icono-nota:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+.nota-contenido {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.nota-footer {
+  padding-top: 10px;
+  border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.nota-materia {
+  font-size: 0.85rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.colores-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.color-btn {
+  width: 100%;
+  aspect-ratio: 1;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.color-btn:hover {
+  transform: scale(1.1);
+}
+
+.color-btn.activo {
+  border-color: #667eea;
+  border-width: 3px;
+}

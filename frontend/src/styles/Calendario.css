@@ -1,0 +1,173 @@
+
+/* =====================================================
+   frontend/src/styles/Calendario.css
+   ===================================================== */
+
+.calendario-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.calendario-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.calendario-controles {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-nav {
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-nav:hover {
+  background: #5568d3;
+}
+
+.mes-actual {
+  color: #667eea;
+  font-size: 1.5rem;
+}
+
+.calendario-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.dia-semana-header {
+  text-align: center;
+  font-weight: 700;
+  color: #667eea;
+  padding: 10px;
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+.dia-celda {
+  min-height: 100px;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  position: relative;
+}
+
+.dia-celda.vacio {
+  background: #f9fafb;
+  border: none;
+}
+
+.dia-celda.hoy {
+  background: #eff6ff;
+  border-color: #667eea;
+  border-width: 2px;
+}
+
+.numero-dia {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.eventos-dia {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.evento-mini {
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eventos-lista {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.eventos-lista h3 {
+  color: #667eea;
+  margin-bottom: 20px;
+}
+
+.eventos-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.evento-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.evento-info h4 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.evento-fecha {
+  color: #667eea;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.evento-descripcion {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.btn-eliminar-evento {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.sin-eventos {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+}
